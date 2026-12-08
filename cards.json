@@ -1,0 +1,178 @@
+{
+  "person": { "given": {"mn": "Ганбаатар", "en": "Ganbaatar"}, "family": {"mn": "Дагвадорж", "en": "Dagvadorj"} },
+  "cards": [
+    {
+      "id": "max-group",
+      "org": { "mn": "Макс Групп", "en": "Max Group" },
+      "title": {
+        "mn": "Монгол Улсын Хөдөлмөрийн Баатар,\n“Макс Групп”-ийн Ерөнхийлөгч,\nТУЗ-ийн дарга",
+        "en": "Hero of Labor of Mongolia,\nPresident & Chairman of the Board"
+      },
+      "phone": "+976-99999999",
+      "accent": "#3446a0",
+      "front": {
+        "background": "static/backgrounds/max-white.jpg",
+        "logo": {
+          "src": { "mn": "static/logos/max-mn-blue.png", "en": "static/logos/max-en-blue.png" }
+        }
+      },
+      "back": {
+        "background": "static/backgrounds/max-blue.jpg",
+        "foil": true,
+        "align": "left",
+        "logo": {
+          "src": { "mn": "static/logos/max-mn-gold-mark.png", "en": "static/logos/max-en-gold-mark.png" },
+          "top": 89,
+          "left": 88
+        },
+        "ink": "#ecdca6",
+        "inkStrong": "#fbeeb7",
+        "name": { "cap": 424, "size": 33 },
+        "title": { "cap": 475, "size": {"mn": 22, "en": 22.7}, "lineHeight": 26 },
+        "qr": "foil"
+      }
+    },
+    {
+      "id": "max-group-black",
+      "org": { "mn": "Макс Групп", "en": "Max Group" },
+      "title": {
+        "mn": "Монгол Улсын Хөдөлмөрийн Баатар,\n“Макс Групп”-ийн Ерөнхийлөгч,\nТУЗ-ийн дарга",
+        "en": "Hero of Labor of Mongolia,\nPresident & Chairman of the Board"
+      },
+      "phone": "+976-99999999",
+      "accent": "#a8853a",
+      "front": {
+        "background": "static/backgrounds/max-black.jpg",
+        "foil": true,
+        "logo": {
+          "src": { "mn": "static/logos/max-mn-gold.png", "en": "static/logos/max-en-gold.png" }
+        }
+      },
+      "back": {
+        "background": "static/backgrounds/max-black.jpg",
+        "foil": true,
+        "align": "left",
+        "logo": {
+          "src": { "mn": "static/logos/max-mn-gold-mark.png", "en": "static/logos/max-en-gold-mark.png" },
+          "top": 89,
+          "left": 88
+        },
+        "ink": "#e6d6a0",
+        "inkStrong": "#fbeeba",
+        "name": { "cap": 424, "size": 33 },
+        "title": { "cap": 475, "size": {"mn": 22, "en": 22.7}, "lineHeight": 26 },
+        "qr": "foil"
+      }
+    },
+    {
+      "id": "tennis",
+      "org": { "mn": "Монголын Теннисний Холбоо", "en": "Mongolian Tennis Association" },
+      "title": { "mn": "Ерөнхийлөгч", "en": "President" },
+      "phone": "+976-99999999",
+      "accent": "#1856db",
+      "front": {
+        "background": "static/backgrounds/tennis.png",
+        "logo": {
+          "src": { "mn": "static/logos/tennis-mn.png", "en": "static/logos/tennis-en.png" },
+          "scale": 1.3
+        }
+      },
+      "back": {
+        "background": "static/backgrounds/tennis.png",
+        "align": "center",
+        "logo": {
+          "src": { "mn": "static/logos/tennis-mn.png", "en": "static/logos/tennis-en.png" },
+          "top": 89
+        },
+        "ink": "#ffffff",
+        "name": { "cap": {"mn": 407, "en": 404}, "size": {"mn": 33, "en": 37} },
+        "title": { "cap": 452, "size": 27 },
+        "qr": "#ffffff"
+      }
+    },
+    {
+      "id": "mncci",
+      "org": {
+        "mn": "Монголын Үндэсний Худалдаа Аж Үйлдвэрийн Танхим",
+        "en": "Mongolian National Chamber of Commerce and Industry"
+      },
+      "title": {
+        "mn": "Удирдах зөвлөлийн тэргүүлэгч,\nТанхимийн дарга",
+        "en": "Member of the Board Presidium,\nPresident of the Chamber"
+      },
+      "phone": "+976-99999999",
+      "accent": "#0c4598",
+      "front": {
+        "background": "static/backgrounds/mncci.jpg",
+        "logo": {
+          "src": { "mn": "static/logos/mncci-mn.png", "en": "static/logos/mncci-en.png" },
+          "scale": 1.4
+        }
+      },
+      "back": {
+        "background": "static/backgrounds/mncci.jpg",
+        "align": "center",
+        "logo": {
+          "src": { "mn": "static/logos/mncci-mn.png", "en": "static/logos/mncci-en.png" },
+          "top": { "mn": 88, "en": 89 }
+        },
+        "ink": "#ffffff",
+        "name": { "cap": {"mn": 403, "en": 408}, "size": {"mn": 40, "en": 33} },
+        "title": { "cap": 462, "size": 25.3, "lineHeight": 38, "uppercase": true },
+        "qr": "#ffffff"
+      }
+    },
+    {
+      "id": "horse-racing",
+      "org": { "mn": "Морин Уралдааны Холбоо", "en": "Horse Racing Association" },
+      "title": { "mn": "Ерөнхийлөгч", "en": "President" },
+      "phone": "+976-99999999",
+      "accent": "#6a3fa6",
+      "front": {
+        "background": "static/backgrounds/horse.jpg",
+        "logo": {
+          "src": { "mn": "static/logos/horse-mn.png", "en": "static/logos/horse-en.png" },
+          "scale": 1.3
+        }
+      },
+      "back": {
+        "background": "static/backgrounds/horse.jpg",
+        "align": "center",
+        "logo": {
+          "src": { "mn": "static/logos/horse-mn.png", "en": "static/logos/horse-en.png" },
+          "top": 89
+        },
+        "ink": "#ffffff",
+        "name": { "cap": 408, "size": 33 },
+        "title": { "cap": 454, "size": 27 },
+        "qr": "#ffffff"
+      }
+    },
+    {
+      "id": "labor-heroes",
+      "org": { "mn": "Хөдөлмөрийн Баатруудын Холбоо", "en": "Association of Heroes of Labor" },
+      "title": { "mn": "Ерөнхийлөгч", "en": "President" },
+      "phone": "+976-99999999",
+      "accent": "#a82515",
+      "front": {
+        "background": "static/backgrounds/heroes.jpg",
+        "logo": {
+          "src": { "mn": "static/logos/heroes-mn.png", "en": "static/logos/heroes-en.png" },
+          "scale": 1.5
+        }
+      },
+      "back": {
+        "background": "static/backgrounds/heroes.jpg",
+        "align": "center",
+        "logo": {
+          "src": { "mn": "static/logos/heroes-mn.png", "en": "static/logos/heroes-en.png" },
+          "top": 89
+        },
+        "ink": "#ffffff",
+        "name": { "cap": 408, "size": 33 },
+        "title": { "cap": 454, "size": 27 },
+        "qr": "#ffffff"
+      }
+    }
+  ]
+}

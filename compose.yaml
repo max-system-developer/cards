@@ -1,0 +1,11 @@
+# docker compose up -d --build   ->   http://<this machine's IP>:8880
+# PORT (shell environment or a .env file next to this one) changes the port; default 8880.
+services:
+  cards:
+    build: .
+    image: business-cards
+    restart: unless-stopped
+    environment:
+      PORT: ${PORT:-8880}
+    ports:
+      - "${PORT:-8880}:${PORT:-8880}"

@@ -1,0 +1,22 @@
+# Serves the PWA over plain HTTP on one port (PORT, default 8880). No certificates.
+# Without HTTPS the browser runs no service worker: the cards work, offline mode and installing don't
+# (except on http://localhost, which browsers treat as secure).
+{
+	auto_https off
+}
+
+:{$PORT:8880} {
+	root * /srv
+	encode zstd gzip
+
+	header {
+		# Revalidate every time (cheap 304s via ETag), so edits show up straight away.
+		Cache-Control "no-cache"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+	header /manifest.webmanifest Content-Type "application/manifest+json"
+
+	file_server
+}
